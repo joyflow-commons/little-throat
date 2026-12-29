@@ -1,0 +1,11 @@
+{
+  "voice": {
+    "pitch": 180,
+    "length": 100,
+    "air": 5,
+    "wobble": 0,
+    "speed": 5,
+    "pace": 100
+  },
+  "score": "h 95 0 0.4\neh 410 0 0.8\nl 90 0 0.5\noh 600 7 1\noh 420 4 0.9\noo 300 4 0.6"
+}
